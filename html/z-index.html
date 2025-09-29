@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <title>z-index in css</title>
+    <style>
+        .box{
+            height:200px;
+            width:200px;
+            border:2px solid black;
+            background-color:aqua;
+           
+        }
+
+        .one{
+            background-color:grey;
+            position:relative;
+            z-index: -2;
+            
+        }
+
+        .two{
+            background-color:green;
+            position:relative;
+            bottom:50px;
+            z-index: 1;
+        }
+
+    </style>
+</html>
+<body>
+    <div class="box one">1</div>
+    <div class="box two">2</div>
+    <div class="box three">3</div>
+</body>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+    <title>face draw in css</title>
+    <style>
+       
+        .face{
+            height:200px;
+            width:200px;
+            background-color:orangered;
+
+            border-radius:50%;
+        }
+        .mouth{
+            height:30px;
+            width:70px;
+            background-color:brown;
+            border-radius:0 0 30px 30px;
+            position:absolute;
+            top:140px;
+            left:70px;
+        }
+        .left-eye,.right-eye{
+            height:20px;
+            width:20px;
+            background-color:black;
+            border-radius:50%;
+            position:absolute;
+            top:50px;
+            left:60px;
+            display:inline-block;
+        }
+        .right-eye{
+            left:130px;
+        }
+        
+    </style>
+</html>
+<body>
+    <div  class="face">
+        <div class="mouth"></div>
+        <div class="left-eye"></div>
+        <div class="right-eye"></div>
+    </div>
+</body>

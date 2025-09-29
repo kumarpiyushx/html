@@ -1,0 +1,40 @@
+.submit{
+    color:blue;
+    background-color:black;
+}
+
+.click{
+    color:orange;
+    background-color:blue;
+}
+
+button:hover{
+    color:green;
+    background-color:red;
+}
+
+h1{
+    color:blue;
+    text-decoration:underline ;
+}
+
+h1:hover{
+    text-align:center;
+
+}
+button:active{
+    background-color:yellow;
+}
+
+input[type="radio"]:checked+label{
+    font-weight:bold;
+    color:blue
+}
+
+div:nth-0f-type(3n){
+    background-color: yellowgreen;
+}
+
+h1::first-letter{
+    color:black;
+}

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Horizontal Scroll Sidebar</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .horizontal-container {
+            display: flex;
+            align-items: center;
+            padding: 10px;
+            background-color: #333;
+            overflow: hidden;
+        }
+
+        .scroll-button {
+            background-color: #444;
+            color: white;
+            border: none;
+            padding: 10px;
+            cursor: pointer;
+            font-size: 18px;
+            border-radius: 5px;
+            margin: 0 5px;
+        }
+
+        .scroll-button:hover {
+            background-color: #666;
+        }
+
+        .scrollable-bar {
+            display: flex;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            width: 100%;
+            gap: 10px;
+        }
+
+        .item {
+            min-width: 120px;
+            height: 80px;
+            background-color: teal;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        /* Hide scrollbar */
+        .scrollable-bar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="horizontal-container">
+        <button class="scroll-button" onclick="scrollLeft()">⟸</button>
+
+        <div class="scrollable-bar" id="scrollBar">
+            <div class="item">Item 1</div>
+            <div class="item">Item 2</div>
+            <div class="item">Item 3</div>
+            <div class="item">Item 4</div>
+            <div class="item">Item 5</div>
+            <div class="item">Item 6</div>
+            <div class="item">Item 7</div>
+            <div class="item">Item 8</div>
+            <div class="item">Item 9</div>
+        </div>
+
+        <button class="scroll-button" onclick="scrollRight()">⟹</button>
+    </div>
+
+    <script>
+        const scrollBar = document.getElementById("scrollBar");
+
+        function scrollLeft() {
+            scrollBar.scrollBy({ left: -150, behavior: 'smooth' });
+        }
+
+        function scrollRight() {
+            scrollBar.scrollBy({ left: 150, behavior: 'smooth' });
+        }
+    </script>
+
+</body>
+</html>

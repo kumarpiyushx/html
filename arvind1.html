@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zomato Card Layout</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<style>
+    body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 18px;
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.card-rating {
+  font-size: 14px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  font-size: 14px;
+  color: #555;
+}
+
+</style>
+<body>
+
+  <h1 class="heading">Restaurants Near You</h1>
+
+  <div class="card-container">
+    <!-- Repeat this card 10 times -->
+    <div class="card">
+      <img src="images.jpeg" alt="Restaurant Image">
+      <div class="card-content">
+        <h3 class="card-title">The Spice Route</h3>
+        <p class="card-rating">⭐ 4.5 • North Indian</p>
+        <p class="card-description">Experience authentic flavors with freshly prepared dishes.</p>
+      </div>
+    </div>
+
+    <!-- You can copy the above card and change the content/images -->
+    <!-- Repeat 9 more times for a total of 10 cards -->
+    <!-- You can copy-paste or use a loop in a templating engine if needed -->
+    
+    <!-- Repeat 9x for demo -->
+    <!-- Here I'm just pasting the same card 9 times for illustration -->
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image">
+        <div class="card-content"><h3 class="card-title">Pizza Corner</h3>
+            <p class="card-rating">⭐ 4.2 • Italian</p><p class="card-description">Hot, cheesy pizzas with a variety of toppings.</p></div></div>
+    <div class="card"><img src="https://b.zmtcdn.com/data/pictures/0/19075850/53686635b4fcbc7e6b397ceb41881126_o2_featured_v2.jpg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Burger Point</h3><p class="card-rating">⭐ 4.0 • Fast Food</p><p class="card-description">Juicy burgers with crispy fries and shakes.</p></div></div>
+    <div class="card"><img src="https://b.zmtcdn.com/data/pictures/0/19075850/53686635b4fcbc7e6b397ceb41881126_o2_featured_v2.jpg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Sushi Zen</h3><p class="card-rating">⭐ 4.7 • Japanese</p><p class="card-description">Fresh sushi rolls and traditional Japanese cuisine.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Biryani House</h3><p class="card-rating">⭐ 4.4 • Mughlai</p><p class="card-description">Royal biryani and rich Mughlai dishes.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Steak Hub</h3><p class="card-rating">⭐ 4.3 • American</p><p class="card-description">Tender steaks grilled to perfection.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Pasta Lane</h3><p class="card-rating">⭐ 4.6 • Italian</p><p class="card-description">Creamy pastas and authentic sauces.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Noodle Bowl</h3><p class="card-rating">⭐ 4.1 • Chinese</p><p class="card-description">Delicious noodles with a spicy twist.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Sweet Tooth</h3><p class="card-rating">⭐ 4.8 • Desserts</p><p class="card-description">Cakes, pastries, and everything sweet.</p></div></div>
+    <div class="card"><img src="images.jpeg" alt="Restaurant Image"><div class="card-content"><h3 class="card-title">Cafe Mocha</h3><p class="card-rating">⭐ 4.5 • Cafe</p><p class="card-description">Perfect place for coffee and snacks.</p></div></div>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>form in html</title>
+        <link rel="stylesheet"href="big form.css">
+    </head>
+    <body>
+     <div>
+        <h1>New Customer Registration Form</h1>
+    </div>
+        <hr/>
+    <br/>
+    <div>
+    <form action="/action">
+        Full Name:
+        <input type="text"placeholder="enter name">
+    <br/>
+        Address:
+        <input type="text"placeholder="enter address">
+    <br/>    
+        <input type="text"placeholder="street address">
+    <br/>    
+        <input type="text"placeholder="street address 2">
+    <br/>    
+        <input type="text"placeholder="city">
+        <input type="text"placeholder="state">
+    </div>
+    <br/>
+    <div>
+        phone number:
+        <input type="number"placeholder="enter number">
+
+    </div>
+    <br/>
+    <div>
+        Email:
+        <input type="text"placeholder="enter email">
+    </div>
+    <br/>
+    <div>
+        how did you hear about us?
+        <select name="hear" id="hear">
+        <option>please select</option> 
+        <option value="google">google</option> 
+        <option value="chatgpt">chatgpt</option> 
+        </select>
+    </div>
+    <br/>
+    <div>
+        feedback about us:
+        <label for="feedback"></label>
+        <textarea id="feedback"name="feedback"rows="4"cols="30"></textarea>
+    </div>
+    <br/>
+    <div>
+        will you be willing to recommand us?
+        <input type="radio"id="yes"name="willing">
+        <label for="yes">yes</label>
+        <input type="radio"id="No"name="willing">
+        <label for="No">No</label>
+        <input type="radio"id="Maybe"name="willing">
+        <label for="maybe">Maybe</label>
+    </div>
+    <br/>
+    <div>
+        <button class="submit">submit</button>
+        <button class="click">click</button> 
+    </div>
+    </form>
+    <br/>
+    <div>
+    <table border="black">
+        <caption>please give refreance of any two people whom you feel:</caption>
+        <tr>
+            <th>No.</th>
+            <th>Full name</th>
+            <th>Address</th>
+            <th>Contact Number</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>
+            <td><input type="text"></td>=
+        </tr>
+    </div>
+
+
+    </table>
+    </body>
+</html>

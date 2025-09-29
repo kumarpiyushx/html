@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<HTML>
+    <title>animation in css</title>
+    <style>
+        .box{
+            height:100px;
+            width:200px;
+            background-color:pink;
+            text-align: center;
+
+           /* animation-name:colorAnimation;
+           animation-duration:3s;
+           animation-timing-function: ease-in;
+           animation-delay:0;
+           animation-iteration-count:infinite;
+           animation-direction:normal; */
+
+
+            animation: widthAnimation 3s ease-in 0s infinite normal;
+        }
+
+
+        @keyframes fontAnimation {
+            from{
+                font-size:20px;
+            }
+            to{
+                font-size:40px;
+            }
+            
+        }
+
+        @keyframes colorAnimation {
+            from{background-color: green; }
+            to{ background-color:blue;}
+            }
+
+        @keyframes widthAnimation {
+            0%{
+                width:8px;
+                background-color:green;
+            }
+            50%{
+                 width:700px;
+                 background-color:blue;
+                 border-radius:15px;
+
+            }
+            100%{
+                 width:900px;
+                 background-color:yellow;
+                 border-radius:30px;
+            }
+         }  h1{
+            text-align: center;
+         }
+
+
+
+         
+    </style>
+</HTML>
+<body>
+    <h1>Animation</h1>
+    <div class="box"> this is a box</div>
+</body>

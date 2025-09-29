@@ -1,0 +1,33 @@
+h1{
+    color:red;
+    text-align:center;
+    text-decoration: black underline;
+    letter-spacing:10px;
+    font-family:arial;
+}
+
+p{
+    color:green;
+    font-size:20px;
+}
+
+button{
+    color:orange;
+    background:blue;
+}
+
+h2{
+    color:black;
+    text-align:left;
+    text-decoration:overline;
+}  
+
+p{
+    font-weight:bold;
+    line-height:2.5;
+}
+
+a{
+    text-decoration:none;
+}
+

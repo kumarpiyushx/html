@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+    <title>flexbox in css</title>
+    <style>
+        #container{
+            height:300px;
+            width:400px;
+            background-color:whitesmoke;
+            border:2px solid black;
+            margin: 10px auto;
+            display:flex;
+            flex-direction:row;
+            justify-content:flex-start;
+            flex-wrap:wrap;
+            align-content:baseline;
+           
+        }
+        h1{
+            text-align:center;
+        }
+        div{
+            height:30px;
+            width:80px;
+            color:white;
+            text-align:center;
+        }
+    </style>
+</html>
+<body>
+    <h1>flexbox playground</h1>
+    <div id="container">
+        <div  style="background-color:violet"> violet</div>
+        <div  style="background-color:indigo">indigo</div>
+        <div   style="background-color:blue" >blue</div>
+        <div  style="background-color:green">green</div>
+        <div  style="background-color:yellow">yellow</div>
+        <div  style="background-color:orange">orange</div>
+        <div  style="background-color:red">red</div>
+    </div>
+</body>
